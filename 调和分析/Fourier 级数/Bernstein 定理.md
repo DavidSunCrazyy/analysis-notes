@@ -1,0 +1,1 @@
+  (Bernstein.) 如果$\alpha>1/2$，则$C^\alpha (\mathbb{T}) \subset \mathbb{A}(\mathbb{T})$。
